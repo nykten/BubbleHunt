@@ -1,0 +1,61 @@
+dock:
+  isLocked: false
+  main:
+    items:
+      - items:
+          - items:
+              - persistentName: Snap.Plugin.Gui.SceneHierarchyEditor
+                Uuid: 6778142c-0629-4c2a-afc3-92a65ce29e1a
+            type: section
+            current: 0
+          - items:
+              - persistentName: Snap.Plugin.Gui.AssetBrowser
+                Uuid: 82bbba75-1dba-4b7a-84cc-efbec206cde2
+            type: section
+            current: 0
+        sizes:
+          - 743
+          - 558
+        type: splitter
+        orientation: vertical
+      - items:
+          - items:
+              - persistentName: Snap.Plugin.Gui.SceneEditor
+                Uuid: a14d85d7-9a15-42a6-913e-3f24dea267c2
+              - persistentName: Snap.Plugin.Gui.Graph.Editor
+                Uuid: 9440a389-cd47-488d-a97a-2cb5c26e69ba
+              - persistentName: Snap.Plugin.Gui.Graph.Editor
+                Uuid: 5e768eeb-df5d-4edb-a663-3e65378f89c5
+              - persistentName: Snap.Plugin.Gui.ScriptEditorPanel
+                Uuid: b74b869d-02d4-4224-b4c6-09a548b13e1c
+            type: section
+            current: 0
+          - items:
+              - persistentName: Snap.Plugin.Gui.LoggerPanel
+                Uuid: 81de965d-0c94-4d28-82cf-901740003a1f
+            type: section
+            current: 0
+        sizes:
+          - 836
+          - 465
+        type: splitter
+        orientation: vertical
+      - items:
+          - persistentName: Snap.Plugin.Gui.InspectorPanel
+            Uuid: 780d9164-e681-4de1-b586-5213ed5523b9
+          - persistentName: Snap.Plugin.Gui.PreviewPanel
+            Uuid: 3b07d981-d6f4-49b4-b279-110bf2d918f9
+        type: section
+        current: 0
+      - items:
+          - persistentName: Snap.Plugin.Gui.PreviewPanel
+            Uuid: b3847979-8aa9-45bc-9b6b-33eac7bbc5de
+        type: section
+        current: 0
+    sizes:
+      - 460
+      - 1055
+      - 433
+      - 595
+    type: splitter
+    orientation: horizontal
